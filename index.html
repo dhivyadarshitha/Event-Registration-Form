@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>College Event Registration</h1>
+        <p>Register for our exciting college workshop!</p>
+
+        <form id="registrationForm" novalidate>
+
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required
+                   aria-describedby="nameError">
+            <small id="nameError" class="error" aria-live="polite"></small>
+
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required
+                   aria-describedby="emailError">
+            <small id="emailError" class="error" aria-live="polite"></small>
+
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required
+                   aria-describedby="phoneError">
+            <small id="phoneError" class="error" aria-live="polite"></small>
+
+            <label for="year">Year of Study *</label>
+            <select id="year" name="year" required
+                    aria-describedby="yearError">
+                <option value="">Select your year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+            <small id="yearError" class="error" aria-live="polite"></small>
+
+            <fieldset>
+                <legend>Workshop Choice *</legend>
+                <label><input type="radio" name="workshop" value="AI & Machine Learning"> AI & Machine Learning</label>
+                <label><input type="radio" name="workshop" value="Web Development"> Web Development</label>
+                <label><input type="radio" name="workshop" value="Cybersecurity"> Cybersecurity</label>
+                <small id="workshopError" class="error" aria-live="polite"></small>
+            </fieldset>
+
+            <label class="terms">
+                <input type="checkbox" id="terms" required>
+                I agree to the terms and conditions.
+            </label>
+            <small id="termsError" class="error" aria-live="polite"></small>
+
+            <button type="submit">Register Now</button>
+        </form>
+
+        <section id="confirmation" aria-live="polite" hidden></section>
+    </main>
+
+</body>
+</html>
